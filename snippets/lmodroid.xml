@@ -203,6 +203,7 @@
     <project path="system/update_engine" name="LMODroid/platform_system_update_engine" groups="pdk" remote="lmodroid"/>
     <project path="system/usb" name="LMODroid/platform_system_usb" groups="pdk" remote="lmodroid" />
     <project path="system/vold" name="LMODroid/platform_system_vold" groups="pdk" remote="lmodroid"/>
+    <project path="system/zygote" name="LMODroid/platform_system_zygote" groups="pdk" remote="lmodroid" />
 
     <!-- Vendor -->
     <project path="trusty/user/base" name="LMODroid/platform_trusty_user_base" groups="trusty,pdk" remote="lmodroid" />
