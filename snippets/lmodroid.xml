@@ -42,6 +42,7 @@
     <project path="development" name="LMODroid/platform_development" remote="lmodroid" />
 
     <!-- External -->
+    <project path="external/aac" name="LMODroid/platform_external_aac" groups="pdk" remote="lmodroid" />
     <project path="external/avb" name="LMODroid/platform_external_avb" groups="pdk" remote="lmodroid" />
     <project path="external/dng_sdk" name="LMODroid/platform_external_dng_sdk" groups="pdk" remote="lmodroid" />
     <project path="external/dtc" name="LMODroid/platform_external_dtc" groups="pdk" remote="lmodroid" />
@@ -64,6 +65,7 @@
     <project path="external/tensorflow" name="LMODroid/platform_external_tensorflow" remote="lmodroid" />
     <project path="external/tigervnc" name="LMODroid/platform_external_tigervnc" remote="lmodroid" />
     <project path="external/tinycompress" name="LMODroid/platform_external_tinycompress" groups="pdk" remote="lmodroid" />
+    <project path="external/tremolo" name="LMODroid/platform_external_tremolo" groups="pdk" remote="lmodroid" />
     <project path="external/wpa_supplicant_8" name="LMODroid/platform_external_wpa_supplicant_8" groups="pdk" remote="lmodroid" />
     <project path="external/yifan" name="LMODroid/platform_external_yifan" remote="lmodroid" />
     <project path="external/zstd" name="LMODroid/platform_external_zstd" groups="pdk" remote="lmodroid" />
@@ -101,6 +103,7 @@
     <project path="packages/apps/Backgrounds" name="LMODroid/platform_packages_apps_Backgrounds" remote="lmodroid" />
     <project path="packages/apps/Car/Settings" name="LMODroid/platform_packages_apps_Car_Settings" remote="lmodroid" />
     <project path="packages/apps/Car/SystemUI" name="LMODroid/platform_packages_apps_Car_SystemUI" remote="lmodroid" />
+    <project path="packages/apps/CellBroadcastReceiver" name="LMODroid/platform_packages_apps_CellBroadcastReceiver" groups="pdk-cw-fs,pdk-fs" remote="lmodroid" />
     <project path="packages/apps/CertInstaller" name="LMODroid/platform_packages_apps_CertInstaller" groups="pdk-cw-fs,pdk-fs" remote="lmodroid" />
     <project path="packages/apps/Contacts" name="LMODroid/platform_packages_apps_Contacts" remote="lmodroid" />
     <project path="packages/apps/DeskClock" name="LMODroid/platform_packages_apps_DeskClock" remote="lmodroid" />
@@ -145,6 +148,8 @@
     <project path="packages/apps/Updater" name="LMODroid/platform_packages_apps_Updater" remote="lmodroid" />
     <project path="packages/apps/WallpaperPicker2" name="LMODroid/platform_packages_apps_WallpaperPicker2" remote="lmodroid" />
     <project path="packages/inputmethods/LatinIME" name="LMODroid/platform_packages_inputmethods_LatinIME" remote="lmodroid" />
+    <project path="packages/modules/CellBroadcastService" name="LMODroid/platform_packages_modules_CellBroadcastService" groups="pdk" remote="lmodroid" />
+    <project path="packages/modules/NeuralNetworks" name="LMODroid/platform_packages_modules_NeuralNetworks" groups="pdk-cw-fs,pdk-fs" remote="lmodroid" />
     <project path="packages/modules/Uwb" name="LMODroid/platform_packages_modules_Uwb" groups="pdk-cw-fs,pdk-fs" remote="lmodroid" />
     <project path="packages/modules/adb" name="LMODroid/platform_packages_modules_adb" remote="lmodroid" />
     <project path="packages/modules/Bluetooth" name="LMODroid/platform_packages_modules_Bluetooth" remote="lmodroid" />
@@ -167,6 +172,7 @@
     <project path="packages/services/BuiltInPrintService" name="LMODroid/platform_packages_services_BuiltInPrintService" groups="pdk-cw-fs,pdk-fs" remote="lmodroid" />
     <project path="packages/services/Car" name="LMODroid/platform_packages_services_Car" groups="pdk-cw-fs,pdk-fs" remote="lmodroid" />
     <project path="packages/services/DeviceAsWebcam" name="LMODroid/platform_packages_services_DeviceAsWebcam" remote="lmodroid" />
+    <project path="packages/services/Iwlan" name="LMODroid/platform_packages_services_Iwlan" groups="pdk-cw-fs,pdk-fs" remote="lmodroid" />
     <project path="packages/services/LMOStats" name="LMODroid/platform_packages_services_LMOStats" remote="lmodroid" />
     <project path="packages/services/Mms" name="LMODroid/platform_packages_services_Mms" groups="pdk-cw-fs,pdk-fs" remote="lmodroid" />
     <project path="packages/services/Telecomm" name="LMODroid/platform_packages_services_Telecomm" remote="lmodroid" />
@@ -183,6 +189,7 @@
     <project path="system/core" name="LMODroid/platform_system_core" remote="lmodroid" />
     <project path="system/incremental_delivery" name="LMODroid/platform_system_incremental_delivery" groups="pdk" remote="lmodroid" />
     <project path="system/keymaster" name="LMODroid/platform_system_keymaster" groups="pdk" remote="lmodroid"/>
+    <project path="system/keymint" name="LMODroid/platform_system_keymint" groups="pdk" remote="lmodroid" />
     <project path="system/libfmq" name="LMODroid/platform_system_libfmq" groups="pdk" remote="lmodroid" />
     <project path="system/libhidl" name="LMODroid/platform_system_libhidl" groups="pdk" remote="lmodroid"/>
     <project path="system/libufdt" name="LMODroid/platform_system_libufdt" groups="pdk" remote="lmodroid" />
@@ -196,6 +203,7 @@
     <project path="system/vold" name="LMODroid/platform_system_vold" groups="pdk" remote="lmodroid"/>
 
     <!-- Vendor -->
+    <project path="trusty/user/base" name="LMODroid/platform_trusty_user_base" groups="trusty,pdk" remote="lmodroid" />
     <project path="vendor/apn" name="LMODroid/platform_vendor_apn" remote="lmodroid" revision="main" />
     <project path="vendor/lmodroid" name="LMODroid/platform_vendor_lmodroid" remote="lmodroid" />
     <project path="vendor/support" name="LMODroid/platform_vendor_support" remote="lmodroid" />
