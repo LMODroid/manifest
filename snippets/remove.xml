@@ -108,7 +108,10 @@
     <remove-project name="platform/packages/apps/TvSystemUI" />
     <remove-project name="platform/packages/apps/WallpaperPicker2" />
     <remove-project name="platform/packages/inputmethods/LatinIME" />
+    <remove-project name="platform/packages/modules/CellBroadcastService" />
+    <remove-project name="platform/packages/modules/CrashRecovery" />
     <remove-project name="platform/packages/modules/IntentResolver" />
+    <remove-project name="platform/packages/modules/Media" />
     <remove-project name="platform/packages/modules/NeuralNetworks" />
     <remove-project name="platform/packages/modules/Nfc" />
     <remove-project name="platform/packages/modules/Profiling" />
@@ -134,6 +137,7 @@
     <remove-project name="platform/packages/services/Telephony" />
 
     <!-- System-->
+    <remove-project name="platform/system/apex" />
     <remove-project name="platform/system/bpf" />
     <remove-project name="platform/system/chre" />
     <remove-project name="platform/system/core" />
