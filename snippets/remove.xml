@@ -110,6 +110,7 @@
     <remove-project name="platform/packages/inputmethods/LatinIME" />
     <remove-project name="platform/packages/modules/CellBroadcastService" />
     <remove-project name="platform/packages/modules/CrashRecovery" />
+    <remove-project name="platform/packages/modules/ImsStack" />
     <remove-project name="platform/packages/modules/IntentResolver" />
     <remove-project name="platform/packages/modules/Media" />
     <remove-project name="platform/packages/modules/NeuralNetworks" />

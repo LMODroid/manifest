@@ -151,6 +151,7 @@
     <project path="packages/inputmethods/LatinIME" name="LMODroid/platform_packages_inputmethods_LatinIME" remote="lmodroid" />
     <project path="packages/modules/CellBroadcastService" name="LMODroid/platform_packages_modules_CellBroadcastService" groups="pdk" remote="lmodroid" />
     <project path="packages/modules/CrashRecovery" name="LMODroid/platform_packages_modules_CrashRecovery" groups="pdk-cw-fs,pdk-fs" remote="lmodroid" />
+    <project path="packages/modules/ImsStack" name="LMODroid/platform_packages_modules_ImsStack" groups="pdk" remote="lmodroid" />
     <project path="packages/modules/IntentResolver" name="LMODroid/platform_packages_modules_IntentResolver" groups="pdk,sysui-studio" remote="lmodroid" />
     <project path="packages/modules/Media" name="LMODroid/platform_packages_modules_Media" groups="pdk" remote="lmodroid" />
     <project path="packages/modules/NeuralNetworks" name="LMODroid/platform_packages_modules_NeuralNetworks" groups="pdk-cw-fs,pdk-fs" remote="lmodroid" />
